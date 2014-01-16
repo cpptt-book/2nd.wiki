@@ -1,1 +1,1 @@
-Welcome to the 2nd wiki!
+[正誤情報](https://github.com/cpptt-book/2nd/wiki/errata)
