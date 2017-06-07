@@ -17,3 +17,4 @@
         decltype(r2)& r6 = i;  // r6 has the type int&
         decltype(r2)&& r7 = i; // r7 has the type int&"
         ```
+    - 参照 : [What does a reference-to-reference mean in C++? (Not an rvalue reference) - StackOverflow](https://stackoverflow.com/questions/27162225/what-does-a-reference-to-reference-mean-in-c-not-an-rvalue-reference)
